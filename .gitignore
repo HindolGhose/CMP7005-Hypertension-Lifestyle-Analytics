@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+*.log
+*.tmp
+data/findings.json
+data/hypertension_processed.csv
