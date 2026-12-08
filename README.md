@@ -1,4 +1,4 @@
-# CMP7005 — Hypertension Risk Analytics: A Modifiable Lifestyle Lens
+# CMP7005 - Hypertension Risk Analytics: A Modifiable Lifestyle Lens
 
 **Module:** Programming for Data Analysis (CMP7005), Semester 1 2026/27
 **Institution:** Cardiff Metropolitan University, School of Technologies
